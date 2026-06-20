@@ -1,0 +1,46 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Publish output (dotnet publish, Blazor WASM AOT/compressed assets)
+[Pp]ublish/
+*.pubxml.user
+
+# Visual Studio
+.vs/
+
+# Per-developer files (*.csproj.user, *.DotSettings.user, etc.) — never shared
+*.user
+*.suo
+
+# MSBuild / build logs
+*.binlog
+msbuild.log
+
+# Test & coverage results (tests/ project lands here once added)
+[Tt]est[Rr]esults/
+*.trx
+*.coverage
+*.coverexml
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# NuGet restore artifacts
+*.nupkg
+*.snupkg
+project.lock.json
+artifacts/
+
+# Local secrets / environment overrides
+#   appsettings.json and appsettings.Development.json ARE tracked (template
+#   defaults, no secrets). Keep real secrets out via the patterns below.
+secrets.json
+appsettings.*.local.json
+.env
+.env.local
+
+# OS cruft
+.DS_Store
+Thumbs.db
+Desktop.ini

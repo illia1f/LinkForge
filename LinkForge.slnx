@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="src/LinkForge.Api/LinkForge.Api.csproj" />
+  <Project Path="src/LinkForge.Application/LinkForge.Application.csproj" />
+  <Project Path="src/LinkForge.Contracts/LinkForge.Contracts.csproj" />
+  <Project Path="src/LinkForge.Domain/LinkForge.Domain.csproj" />
+  <Project Path="src/LinkForge.Infrastructure/LinkForge.Infrastructure.csproj" />
+  <Project Path="src/LinkForge.Web/LinkForge.Web.csproj" />
+</Solution>

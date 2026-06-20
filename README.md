@@ -16,27 +16,23 @@ A simple distributed URL-shortening app where a user submits a long URL, receive
 
 ## Solution Structure
 
+```
 LinkForge/
-
     LinkForge.sln
-
     src/
-
         LinkForge.Api/
         LinkForge.Web/
         LinkForge.Application/
         LinkForge.Domain/
         LinkForge.Infrastructure/
         LinkForge.Contracts/
-
 tests/
-
     LinkForge.UnitTests/
     LinkForge.IntegrationTests/
-
 docs/
-
     prd.md
     roadmap.md
     adrs/
         01_adr.md
+
+```
